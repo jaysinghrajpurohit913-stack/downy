@@ -2,6 +2,12 @@
 
 What changed for people who use Downy. The Release workflow copies the section for the version it builds into the GitHub release.
 
+## Unreleased
+
+### Added
+
+- `downy clear` takes finished and failed downloads off the list from the command line, with `--status done` or `--status failed` to clear only one kind. Finished files stay on disk.
+
 ## 3.5.1
 
 ### Added
