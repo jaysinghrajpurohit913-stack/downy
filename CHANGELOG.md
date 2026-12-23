@@ -2,7 +2,7 @@
 
 What changed for people who use Downy. The Release workflow copies the section for the version it builds into the GitHub release.
 
-## Unreleased
+## 3.5.1
 
 ### Added
 
@@ -10,6 +10,12 @@ What changed for people who use Downy. The Release workflow copies the section f
 - `downy remove <id>` takes a download off the list from the command line.
 - The link grabber now groups AZW3, CBZ, CBR and Markdown files under Documents, JXL under Images, and AIFF and MID under Audio.
 - Ctrl+1, Ctrl+2 and Ctrl+3 switch to Downloads, Finished and Failed.
+
+### Fixed
+
+- Downy starts again when a saved time in its downloads list is damaged. Before, it could crash while loading the list.
+
+Thanks to [@KangW1201](https://github.com/KangW1201), who built all four additions and found the crash.
 
 ## 3.5.0
 
